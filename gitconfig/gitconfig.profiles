@@ -9,4 +9,10 @@
 [includeIf "gitdir:~/workspace/pixsy/"]
   path = ~/workspace/pixsy/.gitconfig
 
+[includeIf "gitdir:~/workspace/paired/"]
+  path = ~/workspace/paired/.gitconfig
+
+[includeIf "gitdir:~/workspace/zoe/"]
+  path = ~/workspace/zoe/.gitconfig
+
 # vim: set ts=2 sts=2 et sw=2 ft=gitconfig:
