@@ -11,3 +11,5 @@
 # vi/vim
 *.swp
 
+
+**/.claude/.cc-writes/
