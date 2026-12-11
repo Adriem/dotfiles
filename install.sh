@@ -28,6 +28,7 @@ OPTIONAL_PACKAGES="
 brew jq             -    JSON processor (used by the jq alias)
 brew kubernetes-cli -    kubectl (used by the k alias)
 brew mise           mise Node, Java and Python version manager
+cask figma          -    Design tool
 "
 
 confirm() {
