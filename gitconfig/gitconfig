@@ -7,8 +7,7 @@
   excludesfile = ~/.gitconfig.ignore
 
 [user]
-  email = adrn.moreno@gmail.com
-  name = Adrian Moreno
+  name = Adrian Moreno  # email lives in ~/.gitconfig.sensitive
 
 [push]
   default = upstream  # If no arguments are provided, push to the upstream
@@ -20,5 +19,6 @@
   autoSetupMerge = true
 
 [include]
+  path = ~/.gitconfig.sensitive # Per-machine values kept out of the repo (created by deploy.sh)
   path = ~/.gitconfig.alias     # Global aliases
   path = ~/.gitconfig.profiles  # Different profiles for different environments
