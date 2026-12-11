@@ -1,0 +1,13 @@
+" Symlinked to ~/.vimrc by deploy.sh
+
+let mapleader = ","     " Set before any <leader> mapping, which uses it at definition time
+
+syntax on               " Syntax highlighting
+set number              " Show the current line's absolute number...
+set relativenumber      " ...and relative numbers on every other line
+
+" Indent with 2 spaces, never tab characters
+set expandtab           " Pressing TAB inserts spaces
+set tabstop=2           " A TAB character in a file looks like 2 spaces
+set softtabstop=2       " TAB/backspace insert/delete 2 spaces
+set shiftwidth=2        " >>, << and auto-indent use 2 spaces
