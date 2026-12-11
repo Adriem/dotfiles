@@ -11,5 +11,10 @@ export LANG=en_US.UTF-8
 export MANPATH="/usr/local/man:$MANPATH"
 export EDITOR="vim"
 
+# Tool version management (node, java, python...) via mise
+if command -v mise > /dev/null 2>&1; then
+  eval "$(mise activate zsh)"
+fi
+
 # Compilation flags
 # export ARCHFLAGS="-arch x86_64
