@@ -1,0 +1,11 @@
+# Global mise configuration, symlinked to ~/.config/mise/config.toml by deploy.sh.
+# Projects override these with their own mise.toml / .tool-versions.
+
+[tools]
+java = "temurin-25"   # kangaroo-core services build with jvmToolchain(25)
+node = "24"
+python = "3.13"
+
+[settings]
+# Also honour .nvmrc / .node-version and .python-version files
+idiomatic_version_file_enable_tools = ["node", "python"]
